@@ -2,7 +2,7 @@
 > building systems that think, move, and matter.
 
 student · builder · full stack / ai / explorer  
-→ [mohitjaryal.online](https://mohitjaryal.online)
+→ [mohitjaryal](https://mohitjaryal.vercel.app)
 
 ---
 
