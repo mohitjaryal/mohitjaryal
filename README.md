@@ -72,13 +72,13 @@ mohit = {
 - 🔭 building full-stack + AI projects
 - 🛠 shipping side projects
 - 📖 reading research papers i barely understand, then understanding them later
-- 🌐 building toward [mohitjaryal.online](https://mohitjaryal.online)
+- 🌐 building toward [mohitjaryal](https://mohitjaryal.vercel.app)
 
 ---
 
 ## connect
 
-- 🌐 website — [mohitjaryal.online](https://mohitjaryal.online)
+- 🌐 website — [mohitjaryal](https://mohitjaryal.vercel.app)
 - 💻 github — [github.com/mohitjaryal](https://github.com/mohitjaryal)
 - 🐦 x — [x.com/mohitjaryal04](https://x.com/mohitjaryal04)
 - 💼 linkedin — [linkedin.com/in/mohitjaryal](https://www.linkedin.com/in/mohitjaryal/)
